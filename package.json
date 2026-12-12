@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-formula-practice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Formula practice by Amer Karim: a marked drill on rearranging the course formulas, with the answer, the unit and the working checked",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
